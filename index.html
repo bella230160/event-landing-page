@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>CodeStorm 2026 | Tech Event</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-black text-white font-sans scroll-smooth">
+
+<!-- Navbar -->
+<nav class="fixed w-full z-50 bg-black/80 backdrop-blur-md border-b border-gray-800">
+  <div class="max-w-7xl mx-auto flex justify-between items-center px-8 py-4">
+    <h1 class="text-2xl font-bold text-cyan-400">CodeStorm 2026</h1>
+    <div class="space-x-8 hidden md:block">
+      <a href="#about" class="hover:text-cyan-400">About</a>
+      <a href="#events" class="hover:text-cyan-400">Events</a>
+      <a href="#schedule" class="hover:text-cyan-400">Schedule</a>
+      <a href="#register" class="hover:text-cyan-400">Register</a>
+    </div>
+  </div>
+</nav>
+
+<!-- Hero -->
+<section class="h-screen flex flex-col justify-center items-center text-center bg-gradient-to-br from-black via-gray-900 to-black">
+  <h2 class="text-6xl font-extrabold text-cyan-400 mb-6">CodeStorm 2026</h2>
+  <p class="text-xl text-gray-400 mb-8">A Futuristic Coding & Innovation Event</p>
+  <a href="#register" class="border border-cyan-400 px-8 py-3 rounded-lg hover:bg-cyan-400 hover:text-black transition">
+    Register Now
+  </a>
+</section>
+
+<!-- About -->
+<section id="about" class="py-24 max-w-6xl mx-auto px-8">
+  <h2 class="text-4xl text-cyan-400 mb-6">About the Event</h2>
+  <p class="text-gray-400 leading-8">
+    CodeStorm is a platform where developers, designers, and innovators compete,
+    collaborate, and create amazing solutions through hackathons, coding contests,
+    and tech talks.
+  </p>
+</section>
+
+<!-- Events -->
+<section id="events" class="py-24 bg-gray-900">
+  <h2 class="text-4xl text-center text-cyan-400 mb-16">Main Events</h2>
+  <div class="max-w-6xl mx-auto grid md:grid-cols-3 gap-10 px-8 text-center">
+    <div class="border border-cyan-400 p-8 rounded-xl">⚡ 24Hr Hackathon</div>
+    <div class="border border-cyan-400 p-8 rounded-xl">💻 Coding Contest</div>
+    <div class="border border-cyan-400 p-8 rounded-xl">🎤 Tech Talks</div>
+  </div>
+</section>
+
+<!-- Schedule -->
+<section id="schedule" class="py-24 max-w-6xl mx-auto px-8">
+  <h2 class="text-4xl text-center text-cyan-400 mb-16">Schedule</h2>
+  <div class="grid md:grid-cols-2 gap-10">
+    <div class="bg-gray-900 p-8 rounded-xl border border-gray-800">10:00 AM — Coding Contest</div>
+    <div class="bg-gray-900 p-8 rounded-xl border border-gray-800">12:00 PM — Hackathon Begins</div>
+    <div class="bg-gray-900 p-8 rounded-xl border border-gray-800">3:00 PM — Tech Talks</div>
+    <div class="bg-gray-900 p-8 rounded-xl border border-gray-800">6:00 PM — Results & Awards</div>
+  </div>
+</section>
+
+<!-- Registration -->
+<section id="register" class="py-24 bg-gray-900">
+  <div class="max-w-xl mx-auto border border-cyan-400 p-10 rounded-xl">
+    <h2 class="text-3xl text-center text-cyan-400 mb-8">Register for CodeStorm</h2>
+
+    <form id="regForm" class="space-y-6">
+      <input type="text" placeholder="Full Name" required class="w-full p-3 rounded bg-black border border-gray-700 text-white">
+      <input type="email" placeholder="Email Address" required class="w-full p-3 rounded bg-black border border-gray-700 text-white">
+      <select required class="w-full p-3 rounded bg-black border border-gray-700 text-white">
+        <option value="">Select Event</option>
+        <option>Hackathon</option>
+        <option>Coding Contest</option>
+        <option>Tech Talks</option>
+      </select>
+
+      <button type="submit" class="w-full border border-cyan-400 py-3 rounded hover:bg-cyan-400 hover:text-black transition">
+        Submit Registration
+      </button>
+    </form>
+
+    <p id="msg" class="text-green-400 text-center mt-4 hidden">
+      ✅ Registration Successful!
+    </p>
+  </div>
+</section>
+
+<footer class="text-center p-6 bg-black text-gray-600 border-t border-gray-800">
+  © 2026 CodeStorm Event
+</footer>
+
+<script>
+document.getElementById("regForm").addEventListener("submit", function(e){
+  e.preventDefault();
+  document.getElementById("msg").classList.remove("hidden");
+  this.reset();
+});
+</script>
+
+</body>
+</html>
